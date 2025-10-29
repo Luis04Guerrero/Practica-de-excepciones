@@ -7,6 +7,8 @@ public class Main {
             System.out.println("La temperatura es "+conversor.celsiusAFarenheit(25));
         } catch (TemperaturaNoValidaException e) {
             e.printStackTrace();
+        } catch (IllegalArgumentException e) {
+            e.printStackTrace();
         }
     }
 }
